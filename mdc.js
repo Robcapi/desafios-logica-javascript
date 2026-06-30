@@ -12,3 +12,5 @@ function calcularMDC(a, b) {
 const num1 = 24;
 const num2 = 36;
 console.log(`O MDC entre ${num1} e ${num2} é: ${calcularMDC(num1, num2)}`);
+
+module.exports = { calcularMDC };
